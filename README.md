@@ -1,10 +1,21 @@
+<h1 align="center">SPF Plugin Installer</h1>
+
+<p align="center">
+    <a href="https://github.com/TrackAndTruckDevs/SPF_Plugin_Installer/releases/latest/" target="_blank" title="SPF Ghidra Pattern Helper release">
+        <img alt="GitHub Release" src="https://img.shields.io/github/v/release/TrackAndTruckDevs/SPF_Plugin_Installer">
+    </a>
+    <a href="/LICENSE" title="SPF_Plugin_Installer license">
+        <img alt="GitHub License" src="https://img.shields.io/github/license/TrackAndTruckDevs/SPF_Plugin_Installer">
+    </a>
+</p>
+
 
 <p align="center">
     <a href="https://www.patreon.com/TrackAndTruckDevs" target="_blank" title="Support us on Patreon">
         <img alt="Patreon" src="https://img.shields.io/badge/patreon-become%20a%20patron-340402?style=flat&logo=patreon">
     </a>
     <a href="https://github.com/TrackAndTruckDevs/SPF_Plugin_Installer/stargazers" title="Liked it? Starred">
-        <img src="https://img.shields.io/github/stars/TrackAndTruckDevs/SPF_GhidraPatternHelper?style=flat&logo=github" alt="Stars" />
+        <img src="https://img.shields.io/github/stars/TrackAndTruckDevs/SPF_Plugin_Installer?style=flat&logo=github" alt="Stars" />
     </a>
     <a href="https://discord.gg/kadd8AQuMt" target="_blank" title="Join our Discord">
         <img alt="Discord" src="https://img.shields.io/badge/discord-join-7289da?style=flat&logo=discord&logoColor=white">
