@@ -1,0 +1,13 @@
+*
+
+!/dist/
+!/dist/**
+!/Output/
+!/Output/**
+
+!/README.md
+!/150×57.bmp
+!/164×164.bmp
+!/icon.ico
+!/.gitignore
+!/plugin-installer.nsi
